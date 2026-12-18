@@ -1,0 +1,162 @@
+{
+ "icdar5@dinov2": {
+  "w_alpha@enc": 0.026451,
+  "emb_rho@enc": 0.040528
+ },
+ "icdar5@resnet50": {
+  "w_alpha@enc": 0.050626,
+  "emb_rho@enc": 0.048872
+ },
+ "icdar5@qwen": {
+  "w_alpha@enc": 0.039123,
+  "emb_rho@enc": 0.056755
+ },
+ "icdar5@gemma": {
+  "w_alpha@enc": 0.028615,
+  "emb_rho@enc": 0.019773
+ },
+ "icdar5@llama": {
+  "w_alpha@enc": 0.105207,
+  "emb_rho@enc": 0.03022
+ },
+ "koniq5@dinov2": {
+  "w_alpha@enc": 0.036624,
+  "emb_rho@enc": 0.102341
+ },
+ "koniq5@resnet50": {
+  "w_alpha@enc": 0.053318,
+  "emb_rho@enc": 0.023329
+ },
+ "koniq5@qwen": {
+  "w_alpha@enc": 0.04282,
+  "emb_rho@enc": 0.026866
+ },
+ "koniq5@gemma": {
+  "w_alpha@enc": 0.020365,
+  "emb_rho@enc": 0.024358
+ },
+ "koniq5@llama": {
+  "w_alpha@enc": 0.081313,
+  "emb_rho@enc": 0.034836
+ },
+ "limuc@dinov2": {
+  "w_alpha@enc": 0.019183,
+  "emb_rho@enc": 0.029387
+ },
+ "limuc@resnet50": {
+  "w_alpha@enc": 0.035556,
+  "emb_rho@enc": 0.038805
+ },
+ "limuc@qwen": {
+  "w_alpha@enc": 0.028034,
+  "emb_rho@enc": 0.025536
+ },
+ "limuc@gemma": {
+  "w_alpha@enc": 0.015636,
+  "emb_rho@enc": 0.024992
+ },
+ "limuc@llama": {
+  "w_alpha@enc": 0.084474,
+  "emb_rho@enc": 0.071381
+ },
+ "adience@dinov2": {
+  "w_alpha@enc": 0.034702,
+  "emb_rho@enc": 0.017136
+ },
+ "adience@resnet50": {
+  "w_alpha@enc": 0.056925,
+  "emb_rho@enc": 0.038869
+ },
+ "adience@qwen": {
+  "w_alpha@enc": 0.047978,
+  "emb_rho@enc": 0.018294
+ },
+ "adience@gemma": {
+  "w_alpha@enc": 0.035818,
+  "emb_rho@enc": 0.022147
+ },
+ "adience@llama": {
+  "w_alpha@enc": 0.077956,
+  "emb_rho@enc": 0.010795
+ },
+ "utkface16@dinov2": {
+  "w_alpha@enc": 0.025643,
+  "emb_rho@enc": 0.010046
+ },
+ "utkface16@resnet50": {
+  "w_alpha@enc": 0.063281,
+  "emb_rho@enc": 0.020516
+ },
+ "utkface16@qwen": {
+  "w_alpha@enc": 0.035442,
+  "emb_rho@enc": 0.010811
+ },
+ "utkface16@gemma": {
+  "w_alpha@enc": 0.035464,
+  "emb_rho@enc": 0.024541
+ },
+ "utkface16@llama": {
+  "w_alpha@enc": 0.08879,
+  "emb_rho@enc": 0.022637
+ },
+ "eyepacs@dinov2": {
+  "w_alpha@enc": 0.026167,
+  "emb_rho@enc": 0.038653
+ },
+ "eyepacs@resnet50": {
+  "w_alpha@enc": 0.045106,
+  "emb_rho@enc": 0.037248
+ },
+ "eyepacs@qwen": {
+  "w_alpha@enc": 0.057015,
+  "emb_rho@enc": 0.03467
+ },
+ "eyepacs@gemma": {
+  "w_alpha@enc": 0.052452,
+  "emb_rho@enc": 0.039847
+ },
+ "eyepacs@llama": {
+  "w_alpha@enc": 0.1178,
+  "emb_rho@enc": 0.046525
+ },
+ "kneeoa@dinov2": {
+  "w_alpha@enc": 0.017282,
+  "emb_rho@enc": 0.05817
+ },
+ "kneeoa@resnet50": {
+  "w_alpha@enc": 0.041906,
+  "emb_rho@enc": 0.035365
+ },
+ "kneeoa@qwen": {
+  "w_alpha@enc": 0.032194,
+  "emb_rho@enc": 0.02548
+ },
+ "kneeoa@gemma": {
+  "w_alpha@enc": 0.009939,
+  "emb_rho@enc": 0.002488
+ },
+ "kneeoa@llama": {
+  "w_alpha@enc": 0.063924,
+  "emb_rho@enc": 0.044112
+ },
+ "aptos@dinov2": {
+  "w_alpha@enc": 0.010117,
+  "emb_rho@enc": 0.033201
+ },
+ "aptos@resnet50": {
+  "w_alpha@enc": 0.023573,
+  "emb_rho@enc": 0.036706
+ },
+ "aptos@qwen": {
+  "w_alpha@enc": 0.020485,
+  "emb_rho@enc": 0.02714
+ },
+ "aptos@gemma": {
+  "w_alpha@enc": 0.011175,
+  "emb_rho@enc": 0.041535
+ },
+ "aptos@llama": {
+  "w_alpha@enc": 0.063389,
+  "emb_rho@enc": 0.072879
+ }
+}
